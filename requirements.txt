@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.26
+requests>=2.31
+beautifulsoup4>=4.12
+openpyxl>=3.1   # leitura de .xlsx
+xlrd>=2.0.1     # leitura de .xls (CONAB antigo e CEPEA)
+duckdb>=1.0     # pipeline em SQL

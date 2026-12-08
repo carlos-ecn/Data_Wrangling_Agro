@@ -1,0 +1,23 @@
+bibliografia data wrangling
+
+
+Taxa de câmbio - R$ / US$ - comercial - venda - média
+https://www.ipeadata.gov.br/
+
+
+NDICADOR DO MILHO ESALQ/BM&FBOVESPA
+https://www.cepea.org.br/br/consultas-ao-banco-de-dados-do-site.aspx
+
+
+exportações mensais milho no período de 2004-07-01 até 2026-10-01
+Comex Stat - Dados Gerais, sistema administrado pela Secretaria de Comércio Exterior (SECEX/MDIC)
+
+
+estoque e produção (CONAB) - Grãos - Milho
+https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/series-historicas
+https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/series-historicas/graos
+
+
+Tabela Registros El Niño e La Niña
+https://meteorologia.unifei.edu.br/teleconexoes/indice?id=anino12
+https://meteorologia.unifei.edu.br/teleconexoes/indice.php?id=oni
